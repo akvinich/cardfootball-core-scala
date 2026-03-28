@@ -1,0 +1,1 @@
+# cardfootball-core-scala
